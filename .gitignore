@@ -1,0 +1,43 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Medical imaging datasets
+raw_dataset/
+dataset/
+
+# Model checkpoints
+checkpoints/*
+!checkpoints/.gitkeep
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Generated Grad-CAM visualizations
+gradcam_outputs*/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.tmp
+*.log
